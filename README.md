@@ -1,3 +1,7 @@
+> [!IMPORTANT]
+> **This repository is archived.** Since [Sentinel Alarm 1.10.0](https://github.com/berkansezer77/sentinel-alarm/releases/tag/v1.10.0) the card ships inside the integration and loads with it, so there is nothing to install separately.
+> If you installed this card from HACS, remove it there and delete any `sentinel-alarm-card` entry under **Settings > Dashboards > Resources**. Your dashboards keep working.
+
 <h1 align="center">Sentinel Alarm Card</h1>
 <p align="center">The Lovelace card for <a href="https://github.com/berkansezer77/sentinel-alarm">Sentinel Alarm</a>.<br>
 Two faces: a quiet one for every day, and one for the moment the alarm goes off.</p>
